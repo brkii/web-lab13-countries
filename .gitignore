@@ -1,0 +1,10 @@
+vendor/
+.env
+.phpunit.cache/
+.phpunit.result.cache
+.tools/
+tmp/
+output/
+lab13-starter/
+.env.*
+!.env.example
