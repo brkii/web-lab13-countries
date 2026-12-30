@@ -33,4 +33,6 @@ Hosted on Render using the starter Dockerfile (PHP 8.3 and Apache). Auto-Deploy 
 
 ## Red run (not deployed)
 
-Pending: add the failed GitHub Actions run link after checking that Render keeps the previous commit live.
+[Failed CI run](https://github.com/brkii/web-lab13-countries/actions/runs/52773419390)
+
+The test was intentionally broken in commit `e3920f9`. CI failed, while the live health endpoint still showed the previous commit `7a8b2ad`. The test was then fixed.

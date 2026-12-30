@@ -37,7 +37,7 @@ final class CountryTest extends TestCase
     }
     public function test_query_is_trimmed_and_uppercased(): void
     {
-        self::assertSame('BA', Country::validateQuery(' xx '));
+        self::assertSame('BA', Country::validateQuery(' ba '));
     }
     public function test_array_query_is_rejected(): void
     {

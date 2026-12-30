@@ -1,19 +1,40 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Country Explorer</title><link rel="stylesheet" href="css/style.css"><script src="js/app.js" defer></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Country Info - Lab 13</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
 </head>
 <body>
-<header><a class="brand" href="./">◎ Country Explorer</a><span class="eyebrow">A LITTLE WORLD OF DISCOVERY</span></header>
-<main>
-<section class="intro">
-<p class="eyebrow">EXPLORE THE WORLD</p><h1>One search.<br>A new perspective.</h1>
-<p class="lead">Discover local names, regions and the countries next door. Where will your curiosity take you?</p>
-<form id="search-form"><label for="country">Choose a country</label><div class="search-row"><select id="country" required><option value="BA">Bosnia and Herzegovina</option><option value="HR">Croatia</option><option value="RS">Serbia</option><option value="ME">Montenegro</option><option value="JP">Japan</option><option value="BR">Brazil</option><option value="IT">Italy</option><option value="DE">Germany</option><option value="FR">France</option><option value="US">United States</option><option value="GB">United Kingdom</option><option value="AU">Australia</option></select><button id="search-button" type="submit">Explore ↗</button></div></form>
-<div class="suggestions"><span>START SOMEWHERE</span><button type="button" data-country="BA">Bosnia</button><button type="button" data-country="JP">Japan</button><button type="button" data-country="BR">Brazil</button><button type="button" data-country="IT">Italy</button></div>
-</section>
-<section class="results-section" aria-labelledby="results-title"><div class="section-heading"><h2 id="results-title">Your discoveries</h2><span id="result-count"></span></div><p id="status" role="status" aria-live="polite">Search for a country to get started.</p><div id="results" class="results" aria-busy="false"></div></section>
-</main>
-<footer><span>COUNTRY EXPLORER / LAB 13</span><span>Country data from <a href="https://date.nager.at/" target="_blank" rel="noopener noreferrer">Nager.Date ↗</a></span></footer>
-</body></html>
+    <main>
+        <h1>Country Info</h1>
+        <p>Select a country to see its basic information.</p>
+
+        <form id="search-form">
+            <label for="country">Country:</label>
+            <select id="country" required>
+                <option value="BA">Bosnia and Herzegovina</option>
+                <option value="HR">Croatia</option>
+                <option value="RS">Serbia</option>
+                <option value="ME">Montenegro</option>
+                <option value="JP">Japan</option>
+                <option value="BR">Brazil</option>
+                <option value="IT">Italy</option>
+                <option value="DE">Germany</option>
+                <option value="FR">France</option>
+                <option value="US">United States</option>
+                <option value="GB">United Kingdom</option>
+                <option value="AU">Australia</option>
+            </select>
+            <button id="search-button" type="submit">Show info</button>
+        </form>
+
+        <p id="status" role="status" aria-live="polite"></p>
+        <div id="results" aria-busy="false"></div>
+
+        <footer>Lab 13 | Data from <a href="https://date.nager.at/">Nager.Date</a></footer>
+    </main>
+</body>
+</html>
